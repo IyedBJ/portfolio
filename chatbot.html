@@ -1,0 +1,32 @@
+<div class="chatbot" id="chatbot">
+    <button class="chatbot__trigger" id="chatbot-trigger" aria-label="Open assistant">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 13.5997 2.37562 15.1116 3.04348 16.4522L2 22L7.54783 20.9565C8.88837 21.6244 10.4003 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 9H16M8 13H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <div class="chatbot__window" id="chatbot-window">
+        <div class="chatbot__header">
+            <div class="chatbot__header-info">
+                <h3>Portfolio Assistant</h3>
+                <p>Ask me anything</p>
+            </div>
+            <button class="chatbot__close" id="chatbot-close" aria-label="Close assistant">&times;</button>
+        </div>
+        <div class="chatbot__messages" id="chatbot-messages">
+            <div class="chat-message bot">
+                <div class="chat-message__content">
+                    Hi! I'm an AI assistant here to help you learn about Iyed's portfolio. You can ask me about his projects, experience, skills, or how to connect with him. What would you like to know?
+                </div>
+            </div>
+        </div>
+        <div class="chatbot__quick-questions" id="quick-questions">
+            <p>Quick questions:</p>
+            <button class="quick-question" data-question="connect">How can I connect with you?</button>
+            <button class="quick-question" data-question="projects">Show me your featured projects</button>
+            <button class="quick-question" data-question="skills">Work experience and skills</button>
+            <button class="quick-question" data-question="summarise">Summarise</button>
+        </div>
+    </div>
+</div>
